@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyPlanner</title>
+</head>
+<body>
+    <header class="header">
+        <h1>📚Study Planner</h1>
+        <p>Organiza tus sesiones de estudio</p>
+    </header>
+    <main class="main">
+        <section class="section">
+            <div class="hoy">
+                <h2>Hoy</h2>
+            </div>
+            <div><span class="objetivos">3 objetivos</span></div>
+            <form>
+                <label for="Anyadir"></label>
+                <input type="text" id="Anyadir" name="task" placeholder="Escribe tus objetivos">
+                <button type="button">Añadir</button>
+            </form>
+            <ul class="list">
+                <li>
+                    <div>HTML</div>
+                    <label>
+                        <input type="checkbox">
+                        Practicar etiquetas semanticas
+                    </label>
+                </li>
+                <li>
+                    <div>CSS</div>
+                    <label>
+                        <input type="checkbox">
+                        Practicar Flexbox
+                    </label>
+                </li>
+                <li>
+                    <div>Proyecto</div>
+                    <label>
+                        <input type="checkbox" checked>
+                       Acabar prueba tecnica HTML y CSS
+                    </label>
+                </li>
+            </ul>
+                <br><br>
+                <div class="acciones">
+                <button type="button">Eliminar tareas completadas</button>
+                <button type="button">Eliminar todas las tareas</button>
+                </div>
+                <br><br>
+                
+        </section>
+    </main>        
+    <footer class="footer">
+        <p>Prueba tecnica HTML y CSS HackABoss</p>
+    </footer>
+</body>
+</html>

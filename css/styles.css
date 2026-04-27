@@ -1,0 +1,84 @@
+.header{
+    text-align: center;
+    padding: 2px;
+    color: aliceblue;
+}
+
+body{
+    font-family: sans-serif;
+    
+    background: radial-gradient(rgb(70, 121, 133), rgba(155, 130, 231, 0.447))
+}
+input[type="checkbox"],
+label {
+  cursor: pointer;
+}
+
+.main {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.section {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.hoy{
+    display: flex;
+    justify-content: start;
+}
+.objetivos{
+    display:flex;
+    justify-content:flex-start;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+button {
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.4s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+}
+@media (max-width: 480px) {
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+ input[type="text"] {
+    width: 100%;
+  }
+form button{
+    width: 100%;
+} 
+.acciones{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.acciones button{
+    width: 100%;
+}
+
+.main{
+    margin: 1rem;
+}
+.list li{
+    padding: 12px;
+}
+
+
+}
